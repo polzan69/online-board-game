@@ -1,0 +1,19 @@
+
+{
+  "compilerOptions": {
+    "target": "ES5",
+    "module": "none",
+    "lib": ["ES5"],
+    "strict": true,
+    "outFile": "./build/main.js",
+    "typeRoots": ["./node_modules"],
+    "types": ["nakama-runtime"],
+    "skipLibCheck": true
+  },
+  "files": [
+    "src/matches/board_game_match.ts",
+    "src/rpc/create_room.ts",
+    "src/main.ts"
+  ]
+}
+

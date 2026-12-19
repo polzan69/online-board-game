@@ -1,0 +1,21 @@
+{
+  "name": "nakama",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@babel/cli": "^8.1.0",
+    "@babel/core": "^8.1.2",
+    "@babel/preset-env": "^8.0.7",
+    "esbuild": "^0.28.2",
+    "nakama-runtime": "github:heroiclabs/nakama-common",
+    "typescript": "^5.9.3"
+  }
+}
